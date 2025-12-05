@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Ellen | Desenvolvedora Front-End</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container header-content">
+            <h1>MARIA ELLEN RODRIGUES</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#github-section">GitHub</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="section dark-bg hero-section">
+            <div class="container hero-content">
+                <img src="img/eu.jpg" alt="Maria Ellen - Foto Profissional" class="hero-avatar">
+
+                <h2>Olá! Eu sou a Maria Ellen</h2>
+                <p class="hero-tagline">
+                    Estudante de Técnico de Informática Para Internet. Desenvolvedora Web Front-End com interesse em
+                    <b>Cybersecurity!</b>
+                </p>
+                <div class="hero-tech-badges">
+                    <i class="fab fa-html5"></i>
+                    <i class="fab fa-css3-alt"></i>
+                    <i class="fab fa-js-square"></i>
+                </div>
+                <a href="#about" class="btn primary-btn hero-btn">Conheça Meu Trabalho <i
+                        class="fas fa-arrow-down"></i></a>
+            </div>
+        </section>
+
+
+        <section id="about" class="section">
+            <div class="container about-content">
+                <div class="photo-container">
+                    <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2lndWpncHBqcnRqY2xyMnJleTZrdGlibW9hcmI3bnh5eWg1c2s4cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/vrFaskYNN8QsmfwtjU/giphy.gif"
+                        alt="Foto Profissional de Maria Ellen">
+                </div>
+                <div class="text-container">
+                    <h2>Venham Conhecer um pouco dos meus projetos</h2>
+                    <p>Aqui estão as minhas linguagens e ferramentas conhecidas. Estou em constante aprendizado e busca
+                        por novos desafios no mundo da tecnologia.</p>
+
+                    <h3>Habilidades Técnicas</h3>
+                    <ul class="skills-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Programação de computadores</li>
+                        <li>Scratch</li>
+                        <li>Git e GitHub</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section dark-bg">
+            <div class="container">
+                <h2>Projetos e Atividades</h2>
+                <p class="section-subtitle">Trabalhos desenvolvidos durante as Unidades Curriculares (UCS). Clique no
+                    demo para ver o projeto!</p>
+
+                <div class="project-card uc-container">
+                    <h3><i class="fas fa-file-code"></i> UC1: Entendendo o HTML</h3>
+                    <p class="uc-description">Atividades iniciais focadas na construção de páginas estáticas, HTML.</p>
+
+                    <ul class="project-list-detail">
+                        <li>
+                            <p class="project-title">1. Atividade de Estrutura HTML (Exemplo)</p>
+                            <p class="project-summary">Criação de um website de filmes simples usando apenas tags HTML
+                                básicas e organização de conteúdo textual.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/filmes2/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/filmes2.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="project-card uc-container">
+                    <h3><i class="fas fa-mobile-alt"></i> UC2: Criação de Layouts Responsivos</h3>
+                    <p class="uc-description">Foco em técnicas avançadas de CSS, Mobile First, Flexbox e Grid Layouts
+                        para garantir que os projetos sejam acessíveis em qualquer dispositivo.</p>
+
+                    <ul class="project-list-detail">
+                        <li>
+                            <p class="project-title">1. Site streetnellen, abordando mais a UI e UX</p>
+                            <p class="project-summary">Design e implementação de uma página de apresentação de produto,
+                                com foco total na responsividade e estética visual moderna.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/Streetnellen/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/Streetnellen.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="project-card uc-container">
+                    <h3><i class="fas fa-mouse-pointer"></i> UC3: Interatividade e Funções com JS E aprimoramento do CSS
+                        E HTML</h3>
+                    <p class="uc-description">Projetos com JavaScript para manipulação do DOM, validação de formulários
+                        e desenvolvimento de componentes interativos (ex: carrossel, modal).</p>
+
+                    <ul class="project-list-detail">
+                        <li>
+                            <p class="project-title">1. Ligar e desligar luz com JS</p>
+                            <p class="project-summary">Implementação de uma luz basica.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/LUZ-JS/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver Demo
+                                    <i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/LUZ-JS.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                        <li>
+                            <p class="project-title">2. Pesquisa Servidores</p>
+                            <p class="project-summary">Pesquisando sobre servidores SFTP E FTP.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/Servidores/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver
+                                    Demo <i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/Servidores.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                        <li>
+                            <p class="project-title">2. Studio Motion</p>
+                            <p class="project-summary">Empresa Aline, de tecnologia.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/Projeto-Aline/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/Projeto-Aline.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                        <li>
+                            <p class="project-title">2. Blog Saborosas Comidas</p>
+                            <p class="project-summary">Blog sobre comidas, sendo bem diversificada e Estruturada.</p>
+                            <div class="project-links">
+                                <a href="https://mariaellendev.github.io/SaborosasComidas/" target="_blank"
+                                    class="btn primary-btn btn-small">Ver Demo <i
+                                        class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/MariaEllendev/SaborosasComidas.git" target="_blank"
+                                    class="btn secondary-btn btn-small">Ver Código <i class="fab fa-github"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="github-section" class="section">
+            <div class="container github-content">
+                <h2>Minhas Contribuições (GitHub)</h2>
+                <p>Veja a organização dos repositórios, o histórico de commits e outros projetos abertos que estou
+                    desenvolvendo. **Clique no botão Start** e use as **setas do teclado** para jogar o Snake Game!</p>
+
+                <a href="https://github.com/MariaEllendev" target="_blank" class="github-icon-link">
+                    <i class="fab fa-github"></i>
+                    <span>Acessar Perfil GitHub</span>
+                </a>
+
+                <div class="github-stats-container">
+                    
+                    <div id="snake-game-wrapper">
+                        <h1>Snake Game</h1>
+                        <canvas id="gameCanvas" width="400" height="400"></canvas>
+                        <div class="score">Score: <span id="score">0</span></div>
+                        <button id="startButton">Start Game</button>
+                        <p>Use as setas do teclado (↑ ↓ ← →) para jogar!</p>
+                    </div>
+                    <p class="stats-note">Divirta-se jogando o Snake Game!</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="section dark-bg">
+            <div class="container contact-content">
+                <h2>Vamos Criar Algo Juntos?</h2>
+                <p>Estou aberta a oportunidades, projetos e networking. Vamos conversar!</p>
+                <div class="contact-links">
+                    <a href="mailto:ellempinho406@gmail.com" target="_blank" class="btn contact-btn email-btn">
+                        <i class="fas fa-envelope"></i> E-mail
+                    </a>
+                    <a href="https://www.linkedin.com/in/maria-ellen-rodrigues-8b943722a/" target="_blank"
+                        class="btn contact-btn linkedin-btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Maria Ellen Rodrigues. Desenvolvido com <i class="fas fa-code"></i> e paixão.</p>
+        </div>
+    </footer>
+
+  <script>
+    // Script para rolagem suave do portfólio
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+    
+    // ==============================================
+    // CÓDIGO DO JOGO DA COBRINHA (COM CORREÇÃO DE SCROLL)
+    // ==============================================
+    const canvas = document.getElementById('gameCanvas');
+    
+    if (canvas) {
+        const ctx = canvas.getContext('2d');
+        const scoreDisplay = document.getElementById('score');
+        const startButton = document.getElementById('startButton');
+
+        const gridSize = 20;
+        let snake = [{ x: 10, y: 10 }];
+        let food = {};
+        let direction = 'right';
+        let changingDirection = false;
+        let score = 0;
+        let gameInterval;
+        let gameSpeed = 150; 
+
+        function generateFood() {
+            food = {
+                x: Math.floor(Math.random() * (canvas.width / gridSize)),
+                y: Math.floor(Math.random() * (canvas.height / gridSize))
+            };
+            for (let i = 0; i < snake.length; i++) {
+                if (food.x === snake[i].x && food.y === snake[i].y) {
+                    generateFood();
+                    return;
+                }
+            }
+        }
+
+        function draw() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (let i = 0; i < snake.length; i++) {
+                ctx.fillStyle = (i === 0) ? '#3498db' : '#2980b9'; 
+                ctx.fillRect(snake[i].x * gridSize, snake[i].y * gridSize, gridSize, gridSize);
+                ctx.strokeStyle = '#2c3e50';
+                ctx.strokeRect(snake[i].x * gridSize, snake[i].y * gridSize, gridSize, gridSize);
+            }
+
+            ctx.fillStyle = '#e74c3c';
+            ctx.fillRect(food.x * gridSize, food.y * gridSize, gridSize, gridSize);
+            ctx.strokeStyle = '#c0392b';
+            ctx.strokeRect(food.x * gridSize, food.y * gridSize, gridSize, gridSize);
+        }
+
+        function update() {
+            if (changingDirection) changingDirection = false;
+
+            const head = { x: snake[0].x, y: snake[0].y };
+
+            switch (direction) {
+                case 'up':
+                    head.y--;
+                    break;
+                case 'down':
+                    head.y++;
+                    break;
+                case 'left':
+                    head.x--;
+                    break;
+                case 'right':
+                    head.x++;
+                    break;
+            }
+
+            if (head.x < 0 || head.x >= canvas.width / gridSize ||
+                head.y < 0 || head.y >= canvas.height / gridSize ||
+                checkSelfCollision(head)) {
+                gameOver();
+                return;
+            }
+
+            snake.unshift(head); 
+
+            if (head.x === food.x && head.y === food.y) {
+                score += 10;
+                scoreDisplay.textContent = score;
+                generateFood();
+            } else {
+                snake.pop(); 
+            }
+
+            draw();
+        }
+
+        function checkSelfCollision(head) {
+            for (let i = 1; i < snake.length; i++) {
+                if (head.x === snake[i].x && head.y === snake[i].y) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        function changeDirection(event) {
+            // Se o jogo não estiver rodando, ou se estiver mudando de direção, ignora o input.
+            if (!gameInterval || changingDirection) return;
+
+            const keyPressed = event.keyCode;
+            const LEFT_KEY = 37;
+            const UP_KEY = 38;
+            const RIGHT_KEY = 39;
+            const DOWN_KEY = 40;
+
+            // Se for uma das teclas de seta, PREVINE a rolagem da tela!
+            if (keyPressed >= 37 && keyPressed <= 40) {
+                event.preventDefault(); changingDirection = true;
+            }
+
+            const goingUp = direction === 'up';
+            const goingDown = direction === 'down';
+            const goingLeft = direction === 'left';
+            const goingRight = direction === 'right';
+
+            if (keyPressed === LEFT_KEY && !goingRight) {
+                direction = 'left';
+            } else if (keyPressed === UP_KEY && !goingDown) {
+                direction = 'up';
+            } else if (keyPressed === RIGHT_KEY && !goingLeft) {
+                direction = 'right';
+            } else if (keyPressed === DOWN_KEY && !goingUp) {
+                direction = 'down';
+            }
+        }
+
+        function startGame() {
+            snake = [{ x: 10, y: 10 }];
+            direction = 'right';
+            score = 0;
+            scoreDisplay.textContent = score;
+            clearInterval(gameInterval);
+
+            startButton.style.display = 'none'; 
+            canvas.style.opacity = '1';
+
+            generateFood();
+            gameInterval = setInterval(update, gameSpeed);
+        }
+
+        function gameOver() {
+            clearInterval(gameInterval);
+            startButton.textContent = 'Jogar Novamente';
+            startButton.style.display = 'block';
+            canvas.style.opacity = '0.5';
+        }
+
+        document.addEventListener('keydown', changeDirection);
+        startButton.addEventListener('click', startGame);
+
+        draw();
+        generateFood();
+    }
+    if (keyPressed >= 37 && keyPressed <= 40) {
+    event.preventDefault(); 
+    changingDirection = true;
+}
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,565 @@
+ /* Paleta de Cores Monocromática (Cinza e Branco) */
+        :root {
+            --primary-color: #444444;       /* Cinza escuro principal (quase preto) */
+            --secondary-color: #666666;     /* Cinza médio para fundos escuros */
+            --text-color: #333333;          /* Cor do texto padrão */
+            --light-bg: #f8f8f8;            /* Cinza muito claro para background */
+            --white: #ffffff;
+            --accent-color: #777777;        /* Cinza para destaque e bordas */
+            --spacing: 25px;
+            --hover-effect: #aaaaaa;        /* Cinza claro para hover */
+            /* Cores adicionais para o jogo */
+            --game-container-bg: #2c3e50; 
+            --game-board-bg: #2ecc71;
+            --game-board-border: #27ae60;
+            --game-button-color: #e67e22;
+        }
+
+        /* Base e Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        /* Utilitário de container */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--spacing) 0;
+        }
+
+        /* ======================== ESTRUTURA GERAL ======================== */
+        .section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+            transition: color 0.3s;
+        }
+
+        .section h2:hover {
+            color: var(--secondary-color);
+        }
+
+        .section-subtitle {
+            margin-bottom: 60px;
+            color: #888;
+            font-size: 1.1em;
+        }
+
+        .dark-bg {
+            background-color: var(--secondary-color);
+            color: var(--white);
+        }
+
+        .dark-bg h2 {
+            color: var(--white);
+            border-bottom-color: var(--white);
+        }
+
+        /* ======================== HEADER/NAVBAR ======================== */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px var(--spacing);
+        }
+
+        .header-content h1 {
+            font-size: 1.6em;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin: 0;
+            transition: color 0.3s;
+        }
+
+        .header-content h1:hover {
+            color: var(--hover-effect);
+        }
+
+        nav {
+            background-color: transparent;
+            order: 2;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            margin: 0;
+        }
+
+        .nav-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            padding: 8px 15px;
+            transition: color 0.3s, background-color 0.3s;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--light-bg);
+            color: var(--primary-color);
+        }
+
+
+        /* ======================== HERO SECTION ======================== */
+        .hero-section {
+            padding: 120px 0;
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        .hero-section h2 {
+            font-size: 3.5em;
+            margin-bottom: 5px;
+            color: var(--white);
+            border-bottom: none;
+        }
+
+        .hero-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid var(--white);
+            margin-bottom: 20px;
+            transition: transform 0.4s;
+        }
+
+        .hero-avatar:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-tagline {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        .hero-tech-badges {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+
+        .hero-tech-badges i {
+            margin: 0 10px;
+            color: var(--light-bg);
+        }
+
+        .hero-btn {
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border: 2px solid var(--white);
+            background-color: transparent;
+            color: var(--white);
+        }
+
+        .hero-btn:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+        }
+
+        /* ======================== SOBRE MIM ======================== */
+        #about {
+            background-color: var(--light-bg);
+            padding: 100px 0;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            text-align: left;
+            gap: 60px;
+        }
+
+        .photo-container {
+            flex: 0 0 280px;
+            text-align: center;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 50%;
+            border: 8px solid var(--white);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .photo-container img:hover {
+            transform: scale(1.05);
+        }
+
+        .text-container {
+            flex: 1;
+        }
+
+        .text-container h3 {
+            margin-top: 25px;
+            color: var(--primary-color);
+            font-size: 1.4em;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding-left: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .skills-list li {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+
+        .skills-list li:hover {
+            background-color: var(--hover-effect);
+        }
+
+        /* ======================== PROJETOS ======================== */
+        #projects {
+            background-color: var(--secondary-color);
+            color: var(--white);
+        }
+
+        #projects h2 {
+            color: var(--white);
+        }
+
+        .project-card {
+            background-color: #555;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            text-align: left;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid var(--white);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Botões Gerais de Projeto */
+        .project-links {
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-right: 15px;
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .primary-btn {
+            background-color: var(--white);
+            color: var(--primary-color);
+        }
+
+        .secondary-btn {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .primary-btn:hover {
+            background-color: var(--light-bg);
+            color: var(--primary-color);
+        }
+
+        .secondary-btn:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+            border-color: var(--white);
+        }
+
+
+        /* ESTILOS PARA A NOVA ESTRUTURA EXPANDIDA DE PROJETOS */
+
+        .uc-container {
+            padding-bottom: 20px;
+        }
+
+        .uc-description {
+            font-style: italic;
+            color: #ccc;
+            margin-top: -10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .project-list-detail {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        .project-list-detail li {
+            background-color: #555;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--white);
+            transition: background-color 0.3s;
+        }
+
+        .project-list-detail li:hover {
+            background-color: #666;
+        }
+
+        .project-title {
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+            color: var(--white);
+        }
+
+        .project-summary {
+            font-size: 0.95em;
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        /* Estilo para os botões menores (dentro da lista) */
+        .btn-small {
+            padding: 8px 15px;
+            font-size: 0.9em;
+            border-radius: 20px;
+        }
+
+
+        /* ======================== GITHUB SECTION (Incluindo o Jogo) ======================== */
+        #github-section {
+            background-color: var(--white);
+        }
+
+        .github-stats-container {
+            margin-top: 40px;
+            padding: 30px;
+            background-color: var(--light-bg);
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        /* ESTILO DO CONTAINER DO JOGO DENTRO DO PORTFÓLIO */
+        #snake-game-wrapper {
+            max-width: 440px;
+            width: 100%;
+            height: 500px;
+            margin-top: 20px;
+            border: 3px solid var(--primary-color);
+            border-radius: 5px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            
+            /* Estilos de fundo para o wrapper no portfólio */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            background-color: var(--game-container-bg); 
+            padding: 20px;
+            color: var(--white);
+        }
+
+        #snake-game-wrapper h1 {
+            color: var(--white);
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        /* Estilos específicos do Jogo */
+        #gameCanvas {
+            background-color: var(--game-board-bg);
+            border: 2px solid var(--game-board-border);
+            display: block;
+            margin: 0 auto 15px auto;
+            transition: opacity 0.3s;
+        }
+
+        #snake-game-wrapper .score {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+
+        #startButton {
+            background-color: var(--game-button-color);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #startButton:hover {
+            background-color: #d35400;
+        }
+        
+        #snake-game-wrapper p {
+            font-size: 0.8em; 
+            color: #ccc; 
+            margin-top: 10px;
+        }
+
+
+        .github-icon-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            display: inline-block;
+            gap: 8px;
+            text-decoration: none;
+            margin-top: 25px;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        .github-icon-link:hover {
+            color: var(--hover-effect);
+            transform: scale(1.1);
+            font-size: 1.2em;
+        }
+
+        .fa-github {
+            font-size: 80px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* ======================== CONTATO ======================== */
+        #contact {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        #contact h2 {
+            color: var(--white);
+            border-bottom-color: var(--white);
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .contact-btn {
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.1em;
+            background-color: var(--white);
+            color: var(--primary-color);
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .contact-btn i {
+            color: var(--primary-color);
+        }
+
+        .contact-btn:hover {
+            background-color: var(--light-bg);
+            transform: translateY(-3px);
+        }
+
+        /* ======================== FOOTER ======================== */
+        footer {
+            background-color: var(--secondary-color);
+            color: var(--light-bg);
+            padding: 20px 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        /* ======================== RESPONSIVIDADE ======================== */
+        @media (max-width: 768px) {
+            
+            .header-content {
+                flex-direction: column;
+                padding: 10px 0;
+                text-align: center;
+            }
+
+            .header-content h1 {
+                margin-bottom: 10px;
+            }
+
+            .nav-links {
+                padding: 10px 0;
+                border-top: 1px solid var(--light-bg);
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+
+            .hero-section h2 {
+                font-size: 2.5em;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .photo-container {
+                width: 180px;
+            }
+
+            .project-links a {
+                display: block; 
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+
+            /* Ajuste do container do jogo em mobile */
+            #snake-game-wrapper {
+                height: 420px; 
+                width: 100%;
+                padding: 10px;
+            }
+        }
